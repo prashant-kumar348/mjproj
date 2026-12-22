@@ -1,0 +1,21 @@
+image_size: 224
+patch_size: 16
+vit_embed_dim: 128
+vit_num_heads: 4
+vit_num_layers: 4
+vit_mlp_dim: 256
+vit_dropout: 0.1
+fusion_dense_units: 256
+fusion_dropout: 0.4
+cnn_weights: "imagenet"     # "imagenet" | null
+freeze_cnn_backbone: true
+batch_size: 16
+epochs: 20
+learning_rate: 0.0003
+early_stopping_patience: 5
+reduce_lr_patience: 3
+seed: 42
+split_ratios:
+  train: 0.70
+  val: 0.15
+  test: 0.15
